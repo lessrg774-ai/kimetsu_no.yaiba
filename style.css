@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(Assets/kny.background.jpg);
+    background-attachment: fixed;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%;}
+    50% { background-position: 100% 50%;}
+    100% { background-position: 0% 50%;}
+
+}
+
+header img {
+    height: 150px;
+}
+
+#contenido {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#bienvenida {
+    color: white;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    float: right;
+    padding: 20px;
+}
+
+#menu {
+    border: 5px solid white;
+    background-color: rgb(196, 159, 58);
+}
+
+#menu li {
+    display: inline-block;
+    list-style: none;
+    text-align: center;
+    padding: 15px;
+    width: 20%;
+}
+
+#menu li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#solo {
+    height: 50px;
+    width: 100%;
+    background: #f6c86d;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#uno, #dos, #tres {
+    background: #fffeef;
+    margin-top: 10px;
+}
+
+#pie {
+    background: #f6c86d;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+
+#texto1 {
+    width: 20%;
+    float: right;
+    padding: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+}
+
+#vid1 {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    display: block;
+}
+
+#texto3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+    padding: 10px;
+}
+
+#cancion {
+    float: right;
+}
